@@ -3,7 +3,7 @@
   "meta": {
     "version": "1.0.0",
     "name": "Infoland",
-    "description": "Servidor oficial de Infoland (Fabric 1.21.11)",
+    "description": "Servidor oficial de Infoland (Fabric 1.21.1)",
     "icon": "",
     "address": "infoland-123.play.hosting",
     "mainServer": true,
