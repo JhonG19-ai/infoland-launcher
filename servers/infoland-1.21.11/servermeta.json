@@ -1,0 +1,19 @@
+{
+  "$schema": "file:///C:/Disco%20Futuro/Proyectos/Antigravity/INFOLAND%20LAUNCHER%20v1/nebula-workspace/distro/schemas/ServerMetaSchema.schema.json",
+  "meta": {
+    "version": "1.0.0",
+    "name": "Infoland",
+    "description": "Servidor oficial de Infoland (Fabric 1.21.11)",
+    "icon": "",
+    "address": "infoland-123.play.hosting",
+    "mainServer": true,
+    "autoconnect": true,
+    "javaOptions": {
+      "suggestedMajor": 21
+    }
+  },
+  "fabric": {
+    "version": "0.20.1"
+  },
+  "untrackedFiles": []
+}
