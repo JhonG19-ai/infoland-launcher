@@ -9,7 +9,11 @@
     "mainServer": true,
     "autoconnect": false,
     "javaOptions": {
-      "suggestedMajor": 21
+      "suggestedMajor": 21,
+      "ram": {
+        "recommended": 4096,
+        "minimum": 2048
+      }
     }
   },
   "fabric": {

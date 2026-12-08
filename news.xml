@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Infoland Noticias</title>
+    <link>https://discord.gg/hqBVQ4UQe</link>
+    <description>Anuncios oficiales del servidor Infoland (Fabric 1.21.1)</description>
+    <language>es</language>
+
+    <!--
+      ==========================================================
+      CÓMO PUBLICAR UNA NOTICIA NUEVA:
+      Copia el bloque <item>...</item> y pégalo ARRIBA del anterior.
+      Cambia el título, la fecha (pubDate) y el contenido HTML.
+      ==========================================================
+    -->
+
+    <item>
+      <title>¡Bienvenidos al Launcher Oficial de Infoland!</title>
+      <link>https://discord.gg/hqBVQ4UQe</link>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 -0500</pubDate>
+      <dc:creator>Staff de Infoland</dc:creator>
+      <content:encoded><![CDATA[
+        <p>¡Ya está disponible el <strong>Launcher Oficial de Infoland</strong> para <strong>Minecraft Fabric 1.21.1</strong>!</p>
+        <p><strong>¿Qué incluye?</strong></p>
+        <ul>
+          <li>Acceso <strong>100% No-Premium</strong>: solo escribes tu nickname una vez y le das a <strong>JUGAR</strong>.</li>
+          <li>Descarga automática de <strong>Java 21</strong>, <strong>Fabric</strong> y todos los mods obligatorios del servidor.</li>
+          <li>Menú personalizado dentro del juego con estado en vivo y conexión directa en un clic.</li>
+        </ul>
+        <p>¿Tienes dudas o sugerencias? Únete a nuestro Discord oficial haciendo clic en el ícono de Discord del launcher.</p>
+      ]]></content:encoded>
+    </item>
+  </channel>
+</rss>

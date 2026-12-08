@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "rss": "",
+  "rss": "https://jhong19-ai.github.io/infoland-launcher/news.xml",
   "servers": [
     {
       "id": "infoland-1.21.1",
@@ -13,7 +13,11 @@
       "mainServer": true,
       "autoconnect": false,
       "javaOptions": {
-        "suggestedMajor": 21
+        "suggestedMajor": 21,
+        "ram": {
+          "recommended": 4096,
+          "minimum": 2048
+        }
       },
       "modules": [
         {
@@ -146,6 +150,16 @@
             "size": 188035,
             "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.21.1/fabricmods/required/melody_fabric_1.0.10_MC_1.21.jar",
             "MD5": "0f1bfbf2dd4fa047a1616fc448f3b856"
+          }
+        },
+        {
+          "id": "net.lionarius:skinrestorer:2.11.1+1.21-fabric@jar",
+          "name": "SkinRestorer",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 291538,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.21.1/fabricmods/required/skinrestorer-2.11.1+1.21-fabric.jar",
+            "MD5": "4f6e76ff466dacd4cb12043dfa8f81c8"
           }
         },
         {
