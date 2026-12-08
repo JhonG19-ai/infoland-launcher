@@ -1143,16 +1143,6 @@
           }
         },
         {
-          "id": "me.steinborn.krypton.mod.shared:krypton:0.2.3@jar",
-          "name": "Krypton",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 185895,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/krypton-0.2.3.jar.disabled",
-            "MD5": "3bf353c1ab576b57c003109c079e2ec8"
-          }
-        },
-        {
           "id": "dev.lambdaurora:lambdynlights:4.4.0+1.20.1@jar",
           "name": "LambDynamicLights",
           "type": "FabricMod",
