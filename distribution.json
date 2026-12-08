@@ -167,9 +167,9 @@
           "name": "btn_hover.png",
           "type": "File",
           "artifact": {
-            "size": 355,
+            "size": 436,
             "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.21.1/files/config/fancymenu/assets/btn_hover.png",
-            "MD5": "5777b41d4edc7800cc59995cf7c4de3c",
+            "MD5": "610c088e4e479ee9474dd6c98be103af",
             "path": "config/fancymenu/assets/btn_hover.png"
           }
         },
@@ -178,9 +178,9 @@
           "name": "btn_normal.png",
           "type": "File",
           "artifact": {
-            "size": 332,
+            "size": 398,
             "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.21.1/files/config/fancymenu/assets/btn_normal.png",
-            "MD5": "67724028d2ec4e5f377ba8d80fd0380d",
+            "MD5": "e7981750b7a429fc3dde8a5d9ed4b150",
             "path": "config/fancymenu/assets/btn_normal.png"
           }
         },
@@ -189,9 +189,9 @@
           "name": "btn_play_hover.png",
           "type": "File",
           "artifact": {
-            "size": 390,
+            "size": 503,
             "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.21.1/files/config/fancymenu/assets/btn_play_hover.png",
-            "MD5": "6b5d90d44ccd47d3998bec25a7790616",
+            "MD5": "e9f0a68e0aa9ee94b872cb1d3d827a53",
             "path": "config/fancymenu/assets/btn_play_hover.png"
           }
         },
@@ -200,9 +200,9 @@
           "name": "btn_play_normal.png",
           "type": "File",
           "artifact": {
-            "size": 370,
+            "size": 490,
             "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.21.1/files/config/fancymenu/assets/btn_play_normal.png",
-            "MD5": "d06d04345375396d04cafcaabc22c616",
+            "MD5": "76642ecfe46ab4fc646b17ad22cd2ce5",
             "path": "config/fancymenu/assets/btn_play_normal.png"
           }
         },
@@ -211,9 +211,9 @@
           "name": "btn_quit_hover.png",
           "type": "File",
           "artifact": {
-            "size": 351,
+            "size": 447,
             "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.21.1/files/config/fancymenu/assets/btn_quit_hover.png",
-            "MD5": "0a927d0c7bf42a53fc8d6dadf42b8145",
+            "MD5": "0531fdd67edb8a4c8fe60cd2f8c6572d",
             "path": "config/fancymenu/assets/btn_quit_hover.png"
           }
         },
@@ -226,6 +226,17 @@
             "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.21.1/files/config/fancymenu/assets/infoland_bg.jpg",
             "MD5": "ea395d5a7b2c37560b786aff1a3e08d0",
             "path": "config/fancymenu/assets/infoland_bg.jpg"
+          }
+        },
+        {
+          "id": "infoland_logo.png",
+          "name": "infoland_logo.png",
+          "type": "File",
+          "artifact": {
+            "size": 194264,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.21.1/files/config/fancymenu/assets/infoland_logo.png",
+            "MD5": "ac8d40a5335035c9bfc94db96c9978c4",
+            "path": "config/fancymenu/assets/infoland_logo.png"
           }
         },
         {
@@ -244,9 +255,9 @@
           "name": "infoland_title_screen.txt",
           "type": "File",
           "artifact": {
-            "size": 10126,
+            "size": 11032,
             "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.21.1/files/config/fancymenu/customization/infoland_title_screen.txt",
-            "MD5": "dd5101bc27c96170addd05cd3abd1ad1",
+            "MD5": "9976bd49f62cbe1738c9954f4eda19a6",
             "path": "config/fancymenu/customization/infoland_title_screen.txt"
           }
         },
