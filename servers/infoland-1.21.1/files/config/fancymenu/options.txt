@@ -2,3 +2,7 @@
 
 B:show_customization_overlay = 'false';
 S:custom_window_title = 'Infoland - Minecraft 1.21.1';
+
+##[tutorial]
+
+B:show_welcome_screen = 'false';
