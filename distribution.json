@@ -679,19 +679,6 @@
           }
         },
         {
-          "id": "link.e4mc:e4mc:6.2.3@jar",
-          "name": "E4mc",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 663705,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/e4mc-fabric-6.2.3.jar",
-            "MD5": "42d79fd738dbda1dbf74266d1851747f"
-          },
-          "required": {
-            "value": false
-          }
-        },
-        {
           "id": "ru.tpsd.eatinganimationmod:eatinganimationid:1.20+1.9.61@jar",
           "name": "Eating Animation",
           "type": "FabricMod",
