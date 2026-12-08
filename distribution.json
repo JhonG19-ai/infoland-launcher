@@ -138,8 +138,11 @@
           "type": "FabricMod",
           "artifact": {
             "size": 43895,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/advancementinfo-1.20-fabric0.83.0-1.4.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/advancementinfo-1.20-fabric0.83.0-1.4.jar",
             "MD5": "1d9875ca82a3f4d545db092f073bcc63"
+          },
+          "required": {
+            "value": false
           }
         },
         {
@@ -148,8 +151,11 @@
           "type": "FabricMod",
           "artifact": {
             "size": 194905,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/AdvancementPlaques-1.20.1-fabric-1.6.7.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/AdvancementPlaques-1.20.1-fabric-1.6.7.jar",
             "MD5": "eeca04d9749959c6d2063f6a0d98fb14"
+          },
+          "required": {
+            "value": false
           }
         },
         {
@@ -238,8 +244,11 @@
           "type": "FabricMod",
           "artifact": {
             "size": 71415,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/animatica-0.6.1+1.20.4.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/animatica-0.6.1+1.20.4.jar",
             "MD5": "62f56949e2f934073f5576fc4758ff4f"
+          },
+          "required": {
+            "value": false
           }
         },
         {
@@ -338,8 +347,11 @@
           "type": "FabricMod",
           "artifact": {
             "size": 1782676,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/BetterF3-7.0.2-Fabric-1.20.1.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/BetterF3-7.0.2-Fabric-1.20.1.jar",
             "MD5": "acda45b22c255f78f3242056b1221c8e"
+          },
+          "required": {
+            "value": false
           }
         },
         {
@@ -348,8 +360,11 @@
           "type": "FabricMod",
           "artifact": {
             "size": 21587,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/bettermounthud-1.2.2.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/bettermounthud-1.2.2.jar",
             "MD5": "fdd255bd204f7d84850fd31ba687ad01"
+          },
+          "required": {
+            "value": false
           }
         },
         {
@@ -358,8 +373,11 @@
           "type": "FabricMod",
           "artifact": {
             "size": 16226,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/BetterPingDisplay-Fabric-1.20.1-1.1.1.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/BetterPingDisplay-Fabric-1.20.1-1.1.1.jar",
             "MD5": "40daa668fb18e365eef2b71138186201"
+          },
+          "required": {
+            "value": false
           }
         },
         {
@@ -398,8 +416,11 @@
           "type": "FabricMod",
           "artifact": {
             "size": 118295,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/borderless-mining-1.1.8+1.20.1.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/borderless-mining-1.1.8+1.20.1.jar",
             "MD5": "e35125dd22a96775fea86c1acef59a9a"
+          },
+          "required": {
+            "value": false
           }
         },
         {
@@ -428,8 +449,11 @@
           "type": "FabricMod",
           "artifact": {
             "size": 170082,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/capes-1.5.2+1.20-fabric.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/capes-1.5.2+1.20-fabric.jar",
             "MD5": "312590823dd12dc676f8908be2e8396d"
+          },
+          "required": {
+            "value": false
           }
         },
         {
@@ -448,8 +472,11 @@
           "type": "FabricMod",
           "artifact": {
             "size": 86846,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/chat_heads-0.15.7-fabric-1.20.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/chat_heads-0.15.7-fabric-1.20.jar",
             "MD5": "2b9a8ef5ce5d477698adcf65c2cd9f1d"
+          },
+          "required": {
+            "value": false
           }
         },
         {
@@ -458,8 +485,11 @@
           "type": "FabricMod",
           "artifact": {
             "size": 391752,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/citresewn-1.1.5+1.20.1.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/citresewn-1.1.5+1.20.1.jar",
             "MD5": "d0d036a2aeff226687f369269524653d"
+          },
+          "required": {
+            "value": false
           }
         },
         {
@@ -508,8 +538,11 @@
           "type": "FabricMod",
           "artifact": {
             "size": 1016063,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/continuity-3.0.0+1.20.1.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/continuity-3.0.0+1.20.1.jar",
             "MD5": "d180631d4db7588393f1d0c280593bc3"
+          },
+          "required": {
+            "value": false
           }
         },
         {
@@ -608,8 +641,11 @@
           "type": "FabricMod",
           "artifact": {
             "size": 57045,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/DetailArmorBar-2.6.3+1.20.1-fabric.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/DetailArmorBar-2.6.3+1.20.1-fabric.jar",
             "MD5": "65bf41573a9920ea732beb6e9564208a"
+          },
+          "required": {
+            "value": false
           }
         },
         {
@@ -638,8 +674,11 @@
           "type": "FabricMod",
           "artifact": {
             "size": 663705,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/e4mc-fabric-6.2.3.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/e4mc-fabric-6.2.3.jar",
             "MD5": "42d79fd738dbda1dbf74266d1851747f"
+          },
+          "required": {
+            "value": false
           }
         },
         {
@@ -648,8 +687,11 @@
           "type": "FabricMod",
           "artifact": {
             "size": 1218710,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/eating-animation-1.20+1.9.61.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/eating-animation-1.20+1.9.61.jar",
             "MD5": "090eeadcff74ce255e97285f8ab56472"
+          },
+          "required": {
+            "value": false
           }
         },
         {
@@ -678,8 +720,11 @@
           "type": "FabricMod",
           "artifact": {
             "size": 60972,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/EnchantmentDescriptions-Fabric-1.20.1-17.1.21.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/EnchantmentDescriptions-Fabric-1.20.1-17.1.21.jar",
             "MD5": "41371521800a398944f02133119b1b88"
+          },
+          "required": {
+            "value": false
           }
         },
         {
@@ -728,8 +773,11 @@
           "type": "FabricMod",
           "artifact": {
             "size": 490690,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/enhancedblockentities-0.9+1.20.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/enhancedblockentities-0.9+1.20.jar",
             "MD5": "bfc7a62a2834f824bb426b73f383e0cb"
+          },
+          "required": {
+            "value": false
           }
         },
         {
@@ -738,8 +786,11 @@
           "type": "FabricMod",
           "artifact": {
             "size": 663136,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/entity_model_features-3.3.15-1.20.1-fabric.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/entity_model_features-3.3.15-1.20.1-fabric.jar",
             "MD5": "ffa4380e6ae29c96d5fd10dea99e74f6"
+          },
+          "required": {
+            "value": false
           }
         },
         {
@@ -748,8 +799,11 @@
           "type": "FabricMod",
           "artifact": {
             "size": 819126,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/entity_texture_features-7.2.8-1.20.1-fabric.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/entity_texture_features-7.2.8-1.20.1-fabric.jar",
             "MD5": "00cce6af9ee1143edcb199bc5936a953"
+          },
+          "required": {
+            "value": false
           }
         },
         {
@@ -808,8 +862,11 @@
           "type": "FabricMod",
           "artifact": {
             "size": 207272,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/fabricskyboxes-0.7.3+mc1.20.1.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/fabricskyboxes-0.7.3+mc1.20.1.jar",
             "MD5": "a3e21b6bb94f98d3b5d29c77d1ad703a"
+          },
+          "required": {
+            "value": false
           }
         },
         {
@@ -818,8 +875,11 @@
           "type": "FabricMod",
           "artifact": {
             "size": 46663,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/fabrishot-1.10.1.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/fabrishot-1.10.1.jar",
             "MD5": "2e08783777a9735f056911f190c3b722"
+          },
+          "required": {
+            "value": false
           }
         },
         {
@@ -828,8 +888,11 @@
           "type": "FabricMod",
           "artifact": {
             "size": 7876,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/fadeless-1.0.1.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/fadeless-1.0.1.jar",
             "MD5": "1b17811bcc7052b8fc38a4c44bcf74a9"
+          },
+          "required": {
+            "value": false
           }
         },
         {
@@ -858,8 +921,11 @@
           "type": "FabricMod",
           "artifact": {
             "size": 26471,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/farsight-fabric-1.20.1-3.9.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/farsight-fabric-1.20.1-3.9.jar",
             "MD5": "e99f6ec8d66f3a7374243633b78a4280"
+          },
+          "required": {
+            "value": false
           }
         },
         {
@@ -948,8 +1014,11 @@
           "type": "FabricMod",
           "artifact": {
             "size": 49495,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/fsb-interop-1.3.6+mc1.20.1-build.50.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/fsb-interop-1.3.6+mc1.20.1-build.50.jar",
             "MD5": "87fa8fe095bad30e9ca15ceb660b5e45"
+          },
+          "required": {
+            "value": false
           }
         },
         {
@@ -1028,8 +1097,11 @@
           "type": "FabricMod",
           "artifact": {
             "size": 119018,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/Iceberg-1.20.1-fabric-1.1.25.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/Iceberg-1.20.1-fabric-1.1.25.jar",
             "MD5": "063fa399d8886abc0b1b612e968b8e0b"
+          },
+          "required": {
+            "value": false
           }
         },
         {
@@ -1078,8 +1150,11 @@
           "type": "FabricMod",
           "artifact": {
             "size": 2726899,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/iris-1.7.6+mc1.20.1.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/iris-1.7.6+mc1.20.1.jar",
             "MD5": "45577adb5ab16505572c6ea4b1006e58"
+          },
+          "required": {
+            "value": false
           }
         },
         {
@@ -1128,8 +1203,11 @@
           "type": "FabricMod",
           "artifact": {
             "size": 1114373,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/lambdynamiclights-4.4.0+1.20.1.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/lambdynamiclights-4.4.0+1.20.1.jar",
             "MD5": "9ebce39aa2ecdb9d32fce5d69674a9b7"
+          },
+          "required": {
+            "value": false
           }
         },
         {
@@ -1148,8 +1226,11 @@
           "type": "FabricMod",
           "artifact": {
             "size": 63969,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/LegendaryTooltips-1.20.1-fabric-1.4.5.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/LegendaryTooltips-1.20.1-fabric-1.4.5.jar",
             "MD5": "da13b6865a45746799f4465409509a52"
+          },
+          "required": {
+            "value": false
           }
         },
         {
@@ -1318,8 +1399,11 @@
           "type": "FabricMod",
           "artifact": {
             "size": 14340,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/main-menu-credits-1.1.2.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/main-menu-credits-1.1.2.jar",
             "MD5": "ca68af4e0939c9b2af2e8f0c5149f1d0"
+          },
+          "required": {
+            "value": false
           }
         },
         {
@@ -1408,8 +1492,11 @@
           "type": "FabricMod",
           "artifact": {
             "size": 721366,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/modmenu-7.2.2.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/modmenu-7.2.2.jar",
             "MD5": "2629511a2d3b141d9f2a24dc9685637e"
+          },
+          "required": {
+            "value": false
           }
         },
         {
@@ -1448,8 +1535,11 @@
           "type": "FabricMod",
           "artifact": {
             "size": 3546,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/morechathistory-1.3.0.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/morechathistory-1.3.0.jar",
             "MD5": "1980ac8b5b66417091d101682af8865c"
+          },
+          "required": {
+            "value": false
           }
         },
         {
@@ -1488,8 +1578,11 @@
           "type": "FabricMod",
           "artifact": {
             "size": 77943,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/MouseTweaks-fabric-mc1.20-2.26.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/MouseTweaks-fabric-mc1.20-2.26.jar",
             "MD5": "3138c776d370c90603938eb54d17469a"
+          },
+          "required": {
+            "value": false
           }
         },
         {
@@ -1558,8 +1651,11 @@
           "type": "FabricMod",
           "artifact": {
             "size": 1872786,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/notenoughanimations-fabric-1.12.7-mc1.20.1.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/notenoughanimations-fabric-1.12.7-mc1.20.1.jar",
             "MD5": "181b7eac8187b27018ed8b89c3149217"
+          },
+          "required": {
+            "value": false
           }
         },
         {
@@ -1578,8 +1674,11 @@
           "type": "FabricMod",
           "artifact": {
             "size": 780572,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/optigui-2.1.7.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/optigui-2.1.7.jar",
             "MD5": "2744ac9b3e4908c3cfcf4362d1437e0f"
+          },
+          "required": {
+            "value": false
           }
         },
         {
@@ -1598,8 +1697,11 @@
           "type": "FabricMod",
           "artifact": {
             "size": 630131,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/particlerain-4.0.4+1.20.1-fabric.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/particlerain-4.0.4+1.20.1-fabric.jar",
             "MD5": "7b27f71e8b222318632ff7529c6b3021"
+          },
+          "required": {
+            "value": false
           }
         },
         {
@@ -1618,8 +1720,11 @@
           "type": "FabricMod",
           "artifact": {
             "size": 5664952,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/PresenceFootsteps-1.10.1+1.20.1.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/PresenceFootsteps-1.10.1+1.20.1.jar",
             "MD5": "4d9d64890b7b90641ce6be7d0c9cd3c6"
+          },
+          "required": {
+            "value": false
           }
         },
         {
@@ -1628,8 +1733,11 @@
           "type": "FabricMod",
           "artifact": {
             "size": 57257,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/Prism-1.20.1-fabric-1.0.5.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/Prism-1.20.1-fabric-1.0.5.jar",
             "MD5": "2eed6d81c1b72c75646d33b1b5d9dcfe"
+          },
+          "required": {
+            "value": false
           }
         },
         {
@@ -1638,8 +1746,11 @@
           "type": "FabricMod",
           "artifact": {
             "size": 144445,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/puzzle-fabric-2.3.0+1.20.1.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/puzzle-fabric-2.3.0+1.20.1.jar",
             "MD5": "69921c3966bf0d3a1734cf90fa8e287b"
+          },
+          "required": {
+            "value": false
           }
         },
         {
@@ -1708,8 +1819,11 @@
           "type": "FabricMod",
           "artifact": {
             "size": 1914357,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/skinlayers3d-fabric-1.11.4-mc1.20.1.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/skinlayers3d-fabric-1.11.4-mc1.20.1.jar",
             "MD5": "e5c54faa32e513b206507870ab290722"
+          },
+          "required": {
+            "value": false
           }
         },
         {
@@ -1788,8 +1902,11 @@
           "type": "FabricMod",
           "artifact": {
             "size": 202462,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/sound-physics-remastered-fabric-1.20.1-1.4.10.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/sound-physics-remastered-fabric-1.20.1-1.4.10.jar",
             "MD5": "0c87cb43caa4521bcd0409a7d31a9127"
+          },
+          "required": {
+            "value": false
           }
         },
         {
@@ -1818,8 +1935,11 @@
           "type": "FabricMod",
           "artifact": {
             "size": 3512733,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/SubtleEffects-fabric-1.20.1-1.15.3.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/SubtleEffects-fabric-1.20.1-1.15.3.jar",
             "MD5": "fff9341cd350ba9eee15264af490fe7c"
+          },
+          "required": {
+            "value": false
           }
         },
         {
@@ -1898,8 +2018,11 @@
           "type": "FabricMod",
           "artifact": {
             "size": 67302,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/visuality-0.7.1+1.20.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/visuality-0.7.1+1.20.jar",
             "MD5": "14aaa65078fcff3af29fef4e1d7d2161"
+          },
+          "required": {
+            "value": false
           }
         },
         {
@@ -1948,8 +2071,11 @@
           "type": "FabricMod",
           "artifact": {
             "size": 871089,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/zoomify-2.15.2+1.20.1.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/zoomify-2.15.2+1.20.1.jar",
             "MD5": "764f1cd15375affb70b5abb277847b4e"
+          },
+          "required": {
+            "value": false
           }
         },
         {
