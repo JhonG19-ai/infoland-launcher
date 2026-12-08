@@ -7,7 +7,7 @@
     "icon": "",
     "address": "infoland-123.play.hosting",
     "mainServer": true,
-    "autoconnect": true,
+    "autoconnect": false,
     "javaOptions": {
       "suggestedMajor": 21
     }

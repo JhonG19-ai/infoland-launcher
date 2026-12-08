@@ -11,7 +11,7 @@
       "address": "infoland-123.play.hosting",
       "minecraftVersion": "1.21.1",
       "mainServer": true,
-      "autoconnect": true,
+      "autoconnect": false,
       "javaOptions": {
         "suggestedMajor": 21
       },
@@ -116,6 +116,69 @@
             "size": 2453994,
             "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.21.1/fabricmods/required/fabric-api-0.116.19+1.21.1.jar",
             "MD5": "54f138fda83786e654de61c83a96ff8c"
+          }
+        },
+        {
+          "id": "de.keksuccino:fancymenu:3.11.1@jar",
+          "name": "FancyMenu",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 38544780,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.21.1/fabricmods/required/fancymenu_fabric_3.11.1_MC_1.21.1.jar",
+            "MD5": "4945a67b931a81a6f61b355cbd763bc8"
+          }
+        },
+        {
+          "id": "de.keksuccino:konkrete:1.9.9@jar",
+          "name": "Konkrete",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 786695,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.21.1/fabricmods/required/konkrete_fabric_1.9.9_MC_1.21.jar",
+            "MD5": "287ee9cfc6015f706672fd8c20f5ef9c"
+          }
+        },
+        {
+          "id": "de.keksuccino:melody:1.0.10@jar",
+          "name": "Melody",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 188035,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.21.1/fabricmods/required/melody_fabric_1.0.10_MC_1.21.jar",
+            "MD5": "0f1bfbf2dd4fa047a1616fc448f3b856"
+          }
+        },
+        {
+          "id": "infoland_bg.jpg",
+          "name": "infoland_bg.jpg",
+          "type": "File",
+          "artifact": {
+            "size": 2670841,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.21.1/files/config/fancymenu/assets/infoland_bg.jpg",
+            "MD5": "ea395d5a7b2c37560b786aff1a3e08d0",
+            "path": "config/fancymenu/assets/infoland_bg.jpg"
+          }
+        },
+        {
+          "id": "infoland_title_screen.txt",
+          "name": "infoland_title_screen.txt",
+          "type": "File",
+          "artifact": {
+            "size": 7432,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.21.1/files/config/fancymenu/customization/infoland_title_screen.txt",
+            "MD5": "8569d7352eccf37d10e09cd936710b34",
+            "path": "config/fancymenu/customization/infoland_title_screen.txt"
+          }
+        },
+        {
+          "id": "options.txt",
+          "name": "options.txt",
+          "type": "File",
+          "artifact": {
+            "size": 108,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.21.1/files/config/fancymenu/options.txt",
+            "MD5": "881ea0be88b769d799f07b9c475cd00a",
+            "path": "config/fancymenu/options.txt"
           }
         }
       ]
