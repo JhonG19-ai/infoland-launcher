@@ -352,6 +352,16 @@
           }
         },
         {
+          "id": "org.betterx:betternether:9.0.13@jar",
+          "name": "Better Nether",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 22991958,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/better-nether-9.0.13.jar",
+            "MD5": "20a774c366f723cd79498c61505b2ba4"
+          }
+        },
+        {
           "id": "me.cominixo:betterf3:7.0.2@jar",
           "name": "BetterF3",
           "type": "FabricMod",
@@ -576,6 +586,16 @@
           }
         },
         {
+          "id": "createstructuresarise:create_structures_arise:156.29.28@jar",
+          "name": "Create: Structures Arise",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1440122,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/create_structures_arise-156.29.28-fabric-1.20.1.jar",
+            "MD5": "da7432e965543b2a7f079aa14ca53d31"
+          }
+        },
+        {
           "id": "com.simibubi:create:6.0.8.1+build.1744-mc1.20.1@jar",
           "name": "Create",
           "type": "FabricMod",
@@ -709,6 +729,16 @@
             "size": 1124008,
             "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/emi-1.1.24+1.20.1+fabric.jar",
             "MD5": "dc887c8c5b62509c7bef8010e34b4ee0"
+          }
+        },
+        {
+          "id": "io.github.kosmx.emotes:emotecraft:2.2.7-b.build.50@jar",
+          "name": "Emotecraft",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 873611,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/emotecraft-for-MC1.20.1-2.2.7-b.build.50-fabric.jar",
+            "MD5": "3a7abdac2462955c5a51af3cd14712ff"
           }
         },
         {
@@ -963,6 +993,16 @@
           }
         },
         {
+          "id": "me.mgin.graves:forgottengraves:3.2.25+1.20.1@jar",
+          "name": "Forgotten Graves",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1419167,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/forgottengraves-3.2.26+1.20.1.jar",
+            "MD5": "835e99bc7d383b9beb454434370dd750"
+          }
+        },
+        {
           "id": "com.github.teamfossilsarcheology:fossil:9.3.4.0@jar",
           "name": "Fossils and Archeology: Revival",
           "type": "FabricMod",
@@ -980,6 +1020,16 @@
             "size": 4141786,
             "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/fossils_delight-0.1.0-fabric.jar",
             "MD5": "2ec78435c9e50ed74439c02bd9f1b9ec"
+          }
+        },
+        {
+          "id": "com.mrcrayfish:framework:0.8.0@jar",
+          "name": "Framework",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1496155,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/framework-fabric-1.20.1-0.8.0-signed.jar",
+            "MD5": "510bd4ccd5428adfe3ae1200b056fc93"
           }
         },
         {
@@ -1043,6 +1093,16 @@
             "size": 322107,
             "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/GlitchCore-fabric-1.20.1-0.0.1.1.jar",
             "MD5": "822ca38dab27c97720c17856fd68624b"
+          }
+        },
+        {
+          "id": "com.mrcrayfish:goblintraders:1.11.5@jar",
+          "name": "Goblin Traders",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 327585,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/goblintraders-fabric-1.20.1-1.11.5.jar",
+            "MD5": "f75b4b2e18086d2299f615c973c4830d"
           }
         },
         {
@@ -1144,11 +1204,8 @@
           "type": "FabricMod",
           "artifact": {
             "size": 2726899,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/iris-1.7.6+mc1.20.1.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/iris-1.7.6+mc1.20.1.jar",
             "MD5": "45577adb5ab16505572c6ea4b1006e58"
-          },
-          "required": {
-            "value": false
           }
         },
         {
@@ -1729,6 +1786,16 @@
           }
         },
         {
+          "id": "com.TNTStudios:playerrevivefabric:1.0.0@jar",
+          "name": "PlayerReviveFabric",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 127613,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/PlayerReviveFabric-1.0.0.jar",
+            "MD5": "472a6b0e598e805b51c539729647b78a"
+          }
+        },
+        {
           "id": "net.subthy:plushie_buddies:1.0.2.hotfix-1.20.1@jar",
           "name": "Plushie Buddies",
           "type": "FabricMod",
@@ -1805,6 +1872,16 @@
             "size": 77304,
             "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/reeses_sodium_options-1.7.2+mc1.20.1-build.101.jar",
             "MD5": "0db2ef332dd00de8c64e34f192317118"
+          }
+        },
+        {
+          "id": "com.mrcrayfish.furniture.refurbished:refurbished_furniture:1.0.20@jar",
+          "name": "MrCrayfish's Furniture Mod: Refurbished",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 6670371,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/refurbished_furniture-fabric-1.20.1-1.0.20.jar",
+            "MD5": "9f15cd6b1bf7db4e4d320c64d290057f"
           }
         },
         {
