@@ -3,17 +3,17 @@
   "rss": "https://jhong19-ai.github.io/infoland-launcher/news.xml",
   "servers": [
     {
-      "id": "infoland-1.21.1",
+      "id": "infoland-1.20.1",
       "name": "Infoland",
-      "description": "Servidor oficial de Infoland (Fabric 1.21.1)",
-      "icon": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.21.1/icon.png",
+      "description": "Servidor oficial de Infoland (Fabric 1.20.1)",
+      "icon": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/icon.png",
       "version": "1.0.0",
       "address": "infoland-123.play.hosting",
-      "minecraftVersion": "1.21.1",
+      "minecraftVersion": "1.20.1",
       "mainServer": true,
       "autoconnect": false,
       "javaOptions": {
-        "suggestedMajor": 21,
+        "suggestedMajor": 17,
         "ram": {
           "recommended": 4096,
           "minimum": 2048
@@ -31,13 +31,13 @@
           },
           "subModules": [
             {
-              "id": "1.21.1-fabric-0.20.1",
+              "id": "1.20.1-fabric-0.20.1",
               "name": "Fabric (version.json)",
               "type": "VersionManifest",
               "artifact": {
                 "size": 2922,
-                "MD5": "23098bd6f83515e7e478a243d682e957",
-                "url": "https://jhong19-ai.github.io/infoland-launcher/repo/versions/1.21.1-fabric-0.20.1/1.21.1-fabric-0.20.1.json"
+                "MD5": "0b0bdd22238879260bc50690291ba8f2",
+                "url": "https://jhong19-ai.github.io/infoland-launcher/repo/versions/1.20.1-fabric-0.20.1/1.20.1-fabric-0.20.1.json"
               }
             },
             {
@@ -101,25 +101,25 @@
               }
             },
             {
-              "id": "net.fabricmc:intermediary:1.21.1",
+              "id": "net.fabricmc:intermediary:1.20.1",
               "name": "Fabric (intermediary)",
               "type": "Library",
               "artifact": {
-                "size": 657725,
-                "MD5": "850be48a3406b9efdf8e64b1c2db97f8",
-                "url": "https://jhong19-ai.github.io/infoland-launcher/repo/lib/net/fabricmc/intermediary/1.21.1/intermediary-1.21.1.jar"
+                "size": 573365,
+                "MD5": "3f4768ac751cac3418266d1d7aa15f55",
+                "url": "https://jhong19-ai.github.io/infoland-launcher/repo/lib/net/fabricmc/intermediary/1.20.1/intermediary-1.20.1.jar"
               }
             }
           ]
         },
         {
-          "id": "generated.fabricmod:fabric-api:0.116.19+1.21.1@jar",
+          "id": "generated.fabricmod:fabric-api:0.92.13+1.20.1@jar",
           "name": "Fabric API",
           "type": "FabricMod",
           "artifact": {
-            "size": 2453994,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.21.1/fabricmods/required/fabric-api-0.116.19+1.21.1.jar",
-            "MD5": "54f138fda83786e654de61c83a96ff8c"
+            "size": 2137259,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/fabric-api-0.92.13+1.20.1.jar",
+            "MD5": "3ec40966ad484e0861bd3ed95f0c1546"
           }
         },
         {
@@ -127,39 +127,39 @@
           "name": "FancyMenu",
           "type": "FabricMod",
           "artifact": {
-            "size": 38544780,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.21.1/fabricmods/required/fancymenu_fabric_3.11.1_MC_1.21.1.jar",
-            "MD5": "4945a67b931a81a6f61b355cbd763bc8"
+            "size": 38496421,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/fancymenu_fabric_3.11.1_MC_1.20.1.jar",
+            "MD5": "b96b416236dfc2d3ea9a7555c49dfb85"
           }
         },
         {
-          "id": "de.keksuccino:konkrete:1.9.9@jar",
+          "id": "de.keksuccino:konkrete:1.8.1@jar",
           "name": "Konkrete",
           "type": "FabricMod",
           "artifact": {
-            "size": 786695,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.21.1/fabricmods/required/konkrete_fabric_1.9.9_MC_1.21.jar",
-            "MD5": "287ee9cfc6015f706672fd8c20f5ef9c"
+            "size": 892067,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/konkrete_fabric_1.8.1_MC_1.20.1.jar",
+            "MD5": "a816ca0f5272f0e60c745f7fe6bef1d6"
           }
         },
         {
-          "id": "de.keksuccino:melody:1.0.10@jar",
+          "id": "de.keksuccino:melody:1.0.3@jar",
           "name": "Melody",
           "type": "FabricMod",
           "artifact": {
-            "size": 188035,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.21.1/fabricmods/required/melody_fabric_1.0.10_MC_1.21.jar",
-            "MD5": "0f1bfbf2dd4fa047a1616fc448f3b856"
+            "size": 39696,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/melody_fabric_1.0.4_MC_1.20.1-1.20.4.jar",
+            "MD5": "8095b46d324586b3cf3d2f5bffe8b417"
           }
         },
         {
-          "id": "net.lionarius:skinrestorer:2.11.1+1.21-fabric@jar",
+          "id": "net.lionarius:skinrestorer:2.11.1+1.20-fabric@jar",
           "name": "SkinRestorer",
           "type": "FabricMod",
           "artifact": {
-            "size": 291538,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.21.1/fabricmods/required/skinrestorer-2.11.1+1.21-fabric.jar",
-            "MD5": "4f6e76ff466dacd4cb12043dfa8f81c8"
+            "size": 290522,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/skinrestorer-2.11.1+1.20-fabric.jar",
+            "MD5": "c54bbb04caa5aeba2cbe4d014f339fc5"
           }
         },
         {
@@ -168,7 +168,7 @@
           "type": "File",
           "artifact": {
             "size": 436,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.21.1/files/config/fancymenu/assets/btn_hover.png",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/files/config/fancymenu/assets/btn_hover.png",
             "MD5": "610c088e4e479ee9474dd6c98be103af",
             "path": "config/fancymenu/assets/btn_hover.png"
           }
@@ -179,7 +179,7 @@
           "type": "File",
           "artifact": {
             "size": 398,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.21.1/files/config/fancymenu/assets/btn_normal.png",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/files/config/fancymenu/assets/btn_normal.png",
             "MD5": "e7981750b7a429fc3dde8a5d9ed4b150",
             "path": "config/fancymenu/assets/btn_normal.png"
           }
@@ -190,7 +190,7 @@
           "type": "File",
           "artifact": {
             "size": 503,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.21.1/files/config/fancymenu/assets/btn_play_hover.png",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/files/config/fancymenu/assets/btn_play_hover.png",
             "MD5": "e9f0a68e0aa9ee94b872cb1d3d827a53",
             "path": "config/fancymenu/assets/btn_play_hover.png"
           }
@@ -201,7 +201,7 @@
           "type": "File",
           "artifact": {
             "size": 490,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.21.1/files/config/fancymenu/assets/btn_play_normal.png",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/files/config/fancymenu/assets/btn_play_normal.png",
             "MD5": "76642ecfe46ab4fc646b17ad22cd2ce5",
             "path": "config/fancymenu/assets/btn_play_normal.png"
           }
@@ -212,7 +212,7 @@
           "type": "File",
           "artifact": {
             "size": 447,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.21.1/files/config/fancymenu/assets/btn_quit_hover.png",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/files/config/fancymenu/assets/btn_quit_hover.png",
             "MD5": "0531fdd67edb8a4c8fe60cd2f8c6572d",
             "path": "config/fancymenu/assets/btn_quit_hover.png"
           }
@@ -223,7 +223,7 @@
           "type": "File",
           "artifact": {
             "size": 2670841,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.21.1/files/config/fancymenu/assets/infoland_bg.jpg",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/files/config/fancymenu/assets/infoland_bg.jpg",
             "MD5": "ea395d5a7b2c37560b786aff1a3e08d0",
             "path": "config/fancymenu/assets/infoland_bg.jpg"
           }
@@ -234,7 +234,7 @@
           "type": "File",
           "artifact": {
             "size": 194264,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.21.1/files/config/fancymenu/assets/infoland_logo.png",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/files/config/fancymenu/assets/infoland_logo.png",
             "MD5": "ac8d40a5335035c9bfc94db96c9978c4",
             "path": "config/fancymenu/assets/infoland_logo.png"
           }
@@ -245,7 +245,7 @@
           "type": "File",
           "artifact": {
             "size": 54,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.21.1/files/config/fancymenu/customizablemenus.txt",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/files/config/fancymenu/customizablemenus.txt",
             "MD5": "f48b2d6759d30c42a8db64bdd738cf37",
             "path": "config/fancymenu/customizablemenus.txt"
           }
@@ -256,8 +256,8 @@
           "type": "File",
           "artifact": {
             "size": 11032,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.21.1/files/config/fancymenu/customization/infoland_title_screen.txt",
-            "MD5": "9976bd49f62cbe1738c9954f4eda19a6",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/files/config/fancymenu/customization/infoland_title_screen.txt",
+            "MD5": "a8e68399e3b836c187117908895c277e",
             "path": "config/fancymenu/customization/infoland_title_screen.txt"
           }
         },
@@ -267,8 +267,8 @@
           "type": "File",
           "artifact": {
             "size": 156,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.21.1/files/config/fancymenu/options.txt",
-            "MD5": "76ee8874a2c6bd1586053642abb618a4",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/files/config/fancymenu/options.txt",
+            "MD5": "dbf9e8e661a12d02244564b6d93b92d0",
             "path": "config/fancymenu/options.txt"
           }
         }

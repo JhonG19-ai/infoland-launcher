@@ -3,13 +3,13 @@
   "meta": {
     "version": "1.0.0",
     "name": "Infoland",
-    "description": "Servidor oficial de Infoland (Fabric 1.21.1)",
+    "description": "Servidor oficial de Infoland (Fabric 1.20.1)",
     "icon": "",
     "address": "infoland-123.play.hosting",
     "mainServer": true,
     "autoconnect": false,
     "javaOptions": {
-      "suggestedMajor": 21,
+      "suggestedMajor": 17,
       "ram": {
         "recommended": 4096,
         "minimum": 2048

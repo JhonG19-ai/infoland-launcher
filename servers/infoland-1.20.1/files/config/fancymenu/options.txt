@@ -1,7 +1,7 @@
 ##[general]
 
 B:show_customization_overlay = 'false';
-S:custom_window_title = 'Infoland - Minecraft 1.21.1';
+S:custom_window_title = 'Infoland - Minecraft 1.20.1';
 
 ##[tutorial]
 
