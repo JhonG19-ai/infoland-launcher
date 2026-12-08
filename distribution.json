@@ -453,16 +453,6 @@
           }
         },
         {
-          "id": "net.redstonegames:chefsdelight:1.0.6-fa-1.20.1@jar",
-          "name": "Chefs Delight",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 104457,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/chefs-delight-1.0.6-fa-1.20.1.jar",
-            "MD5": "9717a5caed886438fbf6946244d48757"
-          }
-        },
-        {
           "id": "shcm.shsupercm:citresewn:1.1.5+1.20.1@jar",
           "name": "CIT Resewn",
           "type": "FabricMod",
@@ -590,16 +580,6 @@
             "size": 2355714,
             "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/crittersandcompanions-fabric-1.20.1-2.7.1.jar",
             "MD5": "38bd9ef42904bb32d2c1fc8c977ec758"
-          }
-        },
-        {
-          "id": "generated.fabricmod:mr_ctov_chefsdelightcompat:2.0@jar",
-          "name": "CTOV - Chef's delight Compat",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 100334,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/ctov-chefs-delight-compat-2.0.jar",
-            "MD5": "8ae0775f05faa82afbfa6c1abdd3bce5"
           }
         },
         {
