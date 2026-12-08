@@ -3,7 +3,7 @@ type = fancymenu_layout
 layout-meta {
   identifier = title_screen
   render_custom_elements_behind_vanilla = false
-  last_edited_time = 1796689200000
+  last_edited_time = 1796691700000
   is_enabled = true
   randommode = false
   randomgroup = 1
@@ -48,24 +48,13 @@ element {
   source = &6&lINFOLAND
   source_mode = direct
   shadow = true
-  scale = 2.8
+  scale = 3.0
   base_color = #FFD54FFF
   text_border = 2
   line_spacing = 2
   enable_scrolling = false
   auto_line_wrapping = true
   remove_html_breaks = true
-  code_block_single_color = #737373FF
-  code_block_multi_color = #565656FF
-  headline_line_color = #A9A9A9FF
-  separation_line_color = #A9A9A9FF
-  hyperlink_color = #0771FCFF
-  quote_color = #818181FF
-  quote_indent = 8.0
-  quote_italic = false
-  bullet_list_dot_color = #A9A9A9FF
-  bullet_list_indent = 8.0
-  bullet_list_spacing = 3.0
   parse_markdown = false
   element_type = text_v2
   instance_identifier = infoland-title-text-0001
@@ -81,9 +70,9 @@ element {
   auto_sizing_base_screen_height = 1080
   sticky_anchor = false
   anchor_point = mid-left
-  x = 42
-  y = -82
-  width = 190
+  x = 40
+  y = -98
+  width = 210
   height = 36
   stretch_x = false
   stretch_y = false
@@ -93,15 +82,56 @@ element {
 }
 
 element {
+  interactable = false
+  source = &7Estado: {"placeholder":"serverstatus","values":{"ip":"infoland-123.play.hosting"}} &8| &f{"placeholder":"serverplayercount","values":{"ip":"infoland-123.play.hosting"}} &7jugadores
+  source_mode = direct
+  shadow = true
+  scale = 1.0
+  base_color = #E0E6F0FF
+  text_border = 2
+  line_spacing = 2
+  enable_scrolling = false
+  auto_line_wrapping = false
+  remove_html_breaks = true
+  parse_markdown = false
+  element_type = text_v2
+  instance_identifier = infoland-status-text-0001
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in_v2 = first_time
+  fade_in_speed = 1.5
+  fade_out = no_fading
+  fade_out_speed = 1.0
+  base_opacity = 1.0
+  auto_sizing = false
+  auto_sizing_base_screen_width = 1920
+  auto_sizing_base_screen_height = 1080
+  sticky_anchor = false
+  anchor_point = mid-left
+  x = 42
+  y = -58
+  width = 230
+  height = 18
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = infoland-status-req-0001
+  [loading_requirement_container_meta:infoland-status-req-0001] = [groups:][instances:]
+}
+
+element {
   button_element_executable_block_identifier = infoland-join-exec-0001
   [executable_action_instance:infoland-join-act-0001][action_type:joinserver] = infoland-123.play.hosting
   [executable_block:infoland-join-exec-0001][type:generic] = [executables:infoland-join-act-0001;]
+  backgroundnormal = [source:local]/config/fancymenu/assets/btn_play_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/btn_play_hover.png
   restartbackgroundanimations = true
   loopbackgroundanimations = true
-  nine_slice_custom_background = false
-  nine_slice_border_x = 5
-  nine_slice_border_y = 5
-  label = Entrar al server
+  nine_slice_custom_background = true
+  nine_slice_border_x = 8
+  nine_slice_border_y = 8
+  label = &6&lENTRAR AL SERVER
+  hoverlabel = &e&l> ENTRAR AL SERVER
   navigatable = true
   widget_active_state_requirement_container_identifier = infoland-join-actreq-0001
   [loading_requirement_container_meta:infoland-join-actreq-0001] = [groups:][instances:]
@@ -120,9 +150,9 @@ element {
   sticky_anchor = false
   anchor_point = mid-left
   x = 40
-  y = -24
-  width = 160
-  height = 24
+  y = -28
+  width = 175
+  height = 28
   stretch_x = false
   stretch_y = false
   stay_on_screen = true
@@ -133,12 +163,15 @@ element {
 vanilla_button {
   button_element_executable_block_identifier = infoland-opt-exec-0001
   [executable_block:infoland-opt-exec-0001][type:generic] = [executables:]
+  backgroundnormal = [source:local]/config/fancymenu/assets/btn_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/btn_hover.png
   restartbackgroundanimations = true
   loopbackgroundanimations = true
-  nine_slice_custom_background = false
-  nine_slice_border_x = 5
-  nine_slice_border_y = 5
-  label = Opciones
+  nine_slice_custom_background = true
+  nine_slice_border_x = 8
+  nine_slice_border_y = 8
+  label = &fOPCIONES
+  hoverlabel = &6&lOPCIONES
   navigatable = true
   widget_active_state_requirement_container_identifier = infoland-opt-actreq-0001
   [loading_requirement_container_meta:infoland-opt-actreq-0001] = [groups:][instances:]
@@ -157,9 +190,9 @@ vanilla_button {
   sticky_anchor = false
   anchor_point = mid-left
   x = 40
-  y = 8
-  width = 160
-  height = 24
+  y = 10
+  width = 175
+  height = 26
   stretch_x = false
   stretch_y = false
   stay_on_screen = true
@@ -172,12 +205,15 @@ vanilla_button {
 vanilla_button {
   button_element_executable_block_identifier = infoland-quit-exec-0001
   [executable_block:infoland-quit-exec-0001][type:generic] = [executables:]
+  backgroundnormal = [source:local]/config/fancymenu/assets/btn_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/btn_quit_hover.png
   restartbackgroundanimations = true
   loopbackgroundanimations = true
-  nine_slice_custom_background = false
-  nine_slice_border_x = 5
-  nine_slice_border_y = 5
-  label = Salir del Juego
+  nine_slice_custom_background = true
+  nine_slice_border_x = 8
+  nine_slice_border_y = 8
+  label = &7SALIR DEL JUEGO
+  hoverlabel = &c&lSALIR DEL JUEGO
   navigatable = true
   widget_active_state_requirement_container_identifier = infoland-quit-actreq-0001
   [loading_requirement_container_meta:infoland-quit-actreq-0001] = [groups:][instances:]
@@ -196,9 +232,9 @@ vanilla_button {
   sticky_anchor = false
   anchor_point = mid-left
   x = 40
-  y = 40
-  width = 160
-  height = 24
+  y = 46
+  width = 175
+  height = 26
   stretch_x = false
   stretch_y = false
   stay_on_screen = true
@@ -206,6 +242,44 @@ vanilla_button {
   [loading_requirement_container_meta:infoland-quit-req-0001] = [groups:][instances:]
   is_hidden = false
   automated_button_clicks = 0
+}
+
+element {
+  interactable = false
+  source = &8Infoland · Fabric 1.21.1
+  source_mode = direct
+  shadow = true
+  scale = 0.85
+  base_color = #B0BAC9FF
+  text_border = 2
+  line_spacing = 2
+  enable_scrolling = false
+  auto_line_wrapping = false
+  remove_html_breaks = true
+  parse_markdown = false
+  element_type = text_v2
+  instance_identifier = infoland-footer-text-0001
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  fade_out_speed = 1.0
+  base_opacity = 0.85
+  auto_sizing = false
+  auto_sizing_base_screen_width = 1920
+  auto_sizing_base_screen_height = 1080
+  sticky_anchor = false
+  anchor_point = bottom-left
+  x = 12
+  y = -18
+  width = 160
+  height = 14
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = infoland-footer-req-0001
+  [loading_requirement_container_meta:infoland-footer-req-0001] = [groups:][instances:]
 }
 
 vanilla_button {
