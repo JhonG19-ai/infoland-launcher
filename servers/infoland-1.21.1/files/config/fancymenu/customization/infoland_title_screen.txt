@@ -3,7 +3,7 @@ type = fancymenu_layout
 layout-meta {
   identifier = title_screen
   render_custom_elements_behind_vanilla = false
-  last_edited_time = 1796688000000
+  last_edited_time = 1796689200000
   is_enabled = true
   randommode = false
   randomgroup = 1
@@ -17,8 +17,10 @@ menu_background {
   slide = false
   repeat_texture = false
   parallax = false
-  parallax_intensity = 0.02
+  parallax_intensity_x = 0.02
+  parallax_intensity_y = 0.02
   invert_parallax = false
+  show_background = true
   background_type = image
 }
 
@@ -238,24 +240,36 @@ vanilla_button {
 
 vanilla_button {
   element_type = vanilla_button
+  instance_identifier = titlescreen_mods_button
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
   instance_identifier = title_screen_copyright_button
   is_hidden = true
 }
 
-vanilla_button {
-  element_type = vanilla_button
-  instance_identifier = minecraft_logo_widget
+deep_element {
+  element_type = title_screen_logo
+  instance_identifier = deep:title_screen_logo
   is_hidden = true
 }
 
-vanilla_button {
-  element_type = vanilla_button
-  instance_identifier = minecraft_branding_widget
+deep_element {
+  element_type = title_screen_branding
+  instance_identifier = deep:title_screen_branding
   is_hidden = true
 }
 
-vanilla_button {
-  element_type = vanilla_button
-  instance_identifier = minecraft_splash_widget
+deep_element {
+  element_type = title_screen_splash
+  instance_identifier = deep:title_screen_splash
+  is_hidden = true
+}
+
+deep_element {
+  element_type = title_screen_realms_notifications
+  instance_identifier = deep:title_screen_realms_notifications
   is_hidden = true
 }

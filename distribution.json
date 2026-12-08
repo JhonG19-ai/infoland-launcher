@@ -164,9 +164,9 @@
           "name": "customizablemenus.txt",
           "type": "File",
           "artifact": {
-            "size": 43,
+            "size": 54,
             "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.21.1/files/config/fancymenu/customizablemenus.txt",
-            "MD5": "afbe1079a697aa483ad468d5c5ce4869",
+            "MD5": "f48b2d6759d30c42a8db64bdd738cf37",
             "path": "config/fancymenu/customizablemenus.txt"
           }
         },
@@ -175,9 +175,9 @@
           "name": "infoland_title_screen.txt",
           "type": "File",
           "artifact": {
-            "size": 7432,
+            "size": 7771,
             "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.21.1/files/config/fancymenu/customization/infoland_title_screen.txt",
-            "MD5": "8569d7352eccf37d10e09cd936710b34",
+            "MD5": "a632a68151cc5fa33ea657bc4d5f6206",
             "path": "config/fancymenu/customization/infoland_title_screen.txt"
           }
         },
