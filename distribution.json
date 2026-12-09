@@ -282,6 +282,16 @@
           }
         },
         {
+          "id": "artifacts:artifacts:9.5.17@jar",
+          "name": "Artifacts",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 960096,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/artifacts-fabric-9.5.17.jar",
+            "MD5": "ad0a6526323f755c19ed8fc7793d7083"
+          }
+        },
+        {
           "id": "generated.fabricmod:mr_ati_structuresvanillaedition:1.4.5@jar",
           "name": "ATi Structures - Vanilla Edition",
           "type": "FabricMod",
@@ -349,6 +359,16 @@
             "size": 22991958,
             "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/better-nether-9.0.13.jar",
             "MD5": "20a774c366f723cd79498c61505b2ba4"
+          }
+        },
+        {
+          "id": "betterdays:betterdays:3.3.4.5@jar",
+          "name": "BetterDays",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 793234,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/betterdays-1.20.1-3.3.4.5-FABRIC.jar",
+            "MD5": "47122a2854da5a31fb26221d4d8c8c65"
           }
         },
         {
@@ -477,6 +497,16 @@
           }
         },
         {
+          "id": "tschipp.carryon:carryon:2.1.2.7@jar",
+          "name": "Carry On",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 443033,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/carryon-fabric-1.20.1-2.1.2.7.jar",
+            "MD5": "c050f3d0934bbd8893fe2353eab906bb"
+          }
+        },
+        {
           "id": "dzwdz.chat_heads:chat_heads:0.15.7@jar",
           "name": "Chat Heads",
           "type": "FabricMod",
@@ -540,6 +570,16 @@
             "size": 185824,
             "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/codxlib-1.6.1-fabric+1.20.1.jar",
             "MD5": "1795e605608d17a058158a2d6a2a7fb8"
+          }
+        },
+        {
+          "id": "com.natamus:collective:8.90@jar",
+          "name": "Collective",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1148212,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/collective-1.20.1-8.90.jar",
+            "MD5": "37d937da1acbb1695da2d0eda943f171"
           }
         },
         {
@@ -1239,6 +1279,16 @@
           }
         },
         {
+          "id": "dev.felnull.imp:iammusicplayer:3.23.3-1.20.1-fabric@jar",
+          "name": "Iam Music Player",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 10342092,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/IMPR-Fabric-3.23.3-1.20.1-1.20.1.jar",
+            "MD5": "03f83b2955420648dfd41b702608bb14"
+          }
+        },
+        {
           "id": "link.infra:indium:1.0.36+mc1.20.1@jar",
           "name": "Indium",
           "type": "FabricMod",
@@ -1246,6 +1296,19 @@
             "size": 105382,
             "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/indium-1.0.36+mc1.20.1.jar",
             "MD5": "21cefdaa742e1f31ded4f85f55a0f41c"
+          }
+        },
+        {
+          "id": "org.anti_ad.mc.ipnext:inventoryprofilesnext:1.10.20@jar",
+          "name": "Inventory Profiles Next",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1455143,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/InventoryProfilesNext-fabric-1.20-1.10.20.jar",
+            "MD5": "d84673b9ba4022ecca60d30d90e9330c"
+          },
+          "required": {
+            "value": false
           }
         },
         {
@@ -1475,6 +1538,19 @@
           }
         },
         {
+          "id": "org.anti_ad.mc:libipn:4.0.2@jar",
+          "name": "LibIPN",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 702814,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/libIPN-fabric-1.20-4.0.2.jar",
+            "MD5": "8e2cc58f5a9149549f544d4a27224646"
+          },
+          "required": {
+            "value": false
+          }
+        },
+        {
           "id": "me.jellysquid.mods:lithium:0.11.4@jar",
           "name": "Lithium",
           "type": "FabricMod",
@@ -1515,6 +1591,16 @@
           },
           "required": {
             "value": false
+          }
+        },
+        {
+          "id": "net.pitan76:mcpitanlib:4.0.9-1.20.1-fabric@jar",
+          "name": "MCPitanLib",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 2887300,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/mcpitanlib-4.0.9-1.20.1-fabric.jar",
+            "MD5": "494dfddf55bafc4df6bb5a83fad7582a"
           }
         },
         {
@@ -1820,6 +1906,16 @@
           },
           "required": {
             "value": false
+          }
+        },
+        {
+          "id": "dev.felnull:otyacraftengine:3.7.1-1.20.1@jar",
+          "name": "Otyacraft Engine Renewed",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 628853,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/otyacraftengine-fabric-mc1.20.1-3.7.1-1.20.1.jar",
+            "MD5": "70f8cb8404c3b0f1c564675cc42d9f36"
           }
         },
         {
@@ -2177,6 +2273,16 @@
           }
         },
         {
+          "id": "com.serilum:treeharvester:11.1@jar",
+          "name": "Tree Harvester",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 115282,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/treeharvester-1.20.1-11.1.jar",
+            "MD5": "df9dc100723182686bc354983c8dada9"
+          }
+        },
+        {
           "id": "dev.emi:trinkets:3.7.2@jar",
           "name": "Trinkets",
           "type": "FabricMod",
@@ -2204,6 +2310,16 @@
             "size": 4192141,
             "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/ubesdelight-fabric-1.20.1-0.4.15.jar",
             "MD5": "b74c54a86f74663b651288a103fc0227"
+          }
+        },
+        {
+          "id": "net.pitan76.uncraftingtable:uncraftingtable76:1.5.6@jar",
+          "name": "Uncrafting Table",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 147099,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/UncraftingTable-fabric-1.5.6.jar",
+            "MD5": "799c6e7856981588bfaf75216b3d2f03"
           }
         },
         {
