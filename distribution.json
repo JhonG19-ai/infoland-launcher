@@ -302,16 +302,6 @@
           }
         },
         {
-          "id": "generated.fabricmod:badoptimizations:3.0.1@jar",
-          "name": "BadOptimizations",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 444649,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/BadOptimizations-3.0.1-1.20.1.jar",
-            "MD5": "968f40695dae588292f992c12644704f"
-          }
-        },
-        {
           "id": "net.blay09.mods:balm:7.3.44@jar",
           "name": "Balm",
           "type": "FabricMod",
@@ -686,6 +676,16 @@
             "size": 2004960,
             "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/diorama-0.13.0+1.20.1.jar",
             "MD5": "9cf6cc5e59e890c371cc044f9556eeed"
+          }
+        },
+        {
+          "id": "net.aurelj:dungeons_arise:2.1.57@jar",
+          "name": "When Dungeons Arise",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 9005634,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/DungeonsArise-1.20.1-2.1.57-fabric-release.jar",
+            "MD5": "c025aa532cfc5854f47a942cb358665d"
           }
         },
         {
