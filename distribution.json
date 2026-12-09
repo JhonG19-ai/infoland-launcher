@@ -699,6 +699,36 @@
           }
         },
         {
+          "id": "fuzs.easyanvils:easyanvils:8.0.2@jar",
+          "name": "Easy Anvils",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 129625,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/EasyAnvils-v8.0.2-1.20.1-Fabric.jar",
+            "MD5": "c9ba3b47dcd5f93002ee1a5237abdf03"
+          }
+        },
+        {
+          "id": "fuzs.easymagic:easymagic:8.0.1@jar",
+          "name": "Easy Magic",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 104693,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/EasyMagic-v8.0.1-1.20.1-Fabric.jar",
+            "MD5": "44d78d2ca99e6d5f4e9fdcfd2c5daec5"
+          }
+        },
+        {
+          "id": "fuzs.easyshulkerboxes:easyshulkerboxes:8.0.2@jar",
+          "name": "Easy Shulker Boxes",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 616123,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/EasyShulkerBoxes-v8.0.2-1.20.1-Fabric.jar",
+            "MD5": "ce884c3d4041b34bf0a77249ebcb9e9c"
+          }
+        },
+        {
           "id": "ru.tpsd.eatinganimationmod:eatinganimationid:1.20+1.9.61@jar",
           "name": "Eating Animation",
           "type": "FabricMod",
@@ -739,6 +769,16 @@
             "size": 873611,
             "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/emotecraft-for-MC1.20.1-2.2.7-b.build.50-fabric.jar",
             "MD5": "3a7abdac2462955c5a51af3cd14712ff"
+          }
+        },
+        {
+          "id": "fuzs.enchantinginfuser:enchantinginfuser:8.0.3@jar",
+          "name": "Enchanting Infuser",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 157962,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/EnchantingInfuser-v8.0.3-1.20.1-Fabric.jar",
+            "MD5": "b1fe9068adda7ba859574763d7366b2c"
           }
         },
         {
@@ -1126,6 +1166,16 @@
           }
         },
         {
+          "id": "fuzs.hangglider:hangglider:8.0.1@jar",
+          "name": "Hang Glider",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 212035,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/HangGlider-v8.0.1-1.20.1-Fabric.jar",
+            "MD5": "1a865bfc51acc7d8b9b153e0a924b32d"
+          }
+        },
+        {
           "id": "dev.hybridlabs:hapi:1.2.1@jar",
           "name": "Hybrid API",
           "type": "FabricMod",
@@ -1508,6 +1558,16 @@
           }
         },
         {
+          "id": "me.katanya04.minespawners:mine-spawners:1.1.5@jar",
+          "name": "Minespawners",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 82312,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/mine-spawners-1.1.5.jar",
+            "MD5": "e1fda964a54f6ac5127cfc937249311a"
+          }
+        },
+        {
           "id": "com.github.mim1q:minecells:1.9.2@jar",
           "name": "Mine Cells",
           "type": "FabricMod",
@@ -1528,6 +1588,16 @@
           }
         },
         {
+          "id": "fr.minevegas.casino:roulettecasino:1.1.4@jar",
+          "name": "MineVegas Casino",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 28168599,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/minevegas-casino-fabric-1.20.1-1.1.4.jar",
+            "MD5": "e5890a3a556b247ded176b6cb93a2db9"
+          }
+        },
+        {
           "id": "generated.fabricmod:mixintrace:1.1.1+1.17@jar",
           "name": "MixinTrace",
           "type": "FabricMod",
@@ -1535,6 +1605,16 @@
             "size": 36039,
             "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/mixintrace-1.1.1+1.17.jar",
             "MD5": "25673336ece740d8127ae7525bc0cd4f"
+          }
+        },
+        {
+          "id": "fuzs.moblassos:moblassos:8.0.2@jar",
+          "name": "Mob Lassos",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 255239,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/MobLassos-v8.0.2-1.20.1-Fabric.jar",
+            "MD5": "8bd9df1564f4a9cc6956039eca790e21"
           }
         },
         {
@@ -1760,6 +1840,19 @@
             "size": 905421,
             "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/owo-lib-0.11.2+1.20.jar",
             "MD5": "9150f588f732ae38c0320a17fa340626"
+          }
+        },
+        {
+          "id": "fuzs.paperdoll:paperdoll:8.0.0@jar",
+          "name": "Paper Doll",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 49554,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/PaperDoll-v8.0.0-1.20.1-Fabric.jar",
+            "MD5": "861d024ba4705651ec3fe97c649b703b"
+          },
+          "required": {
+            "value": false
           }
         },
         {
@@ -2074,6 +2167,16 @@
           }
         },
         {
+          "id": "fuzs.tinyskeletons:tinyskeletons:8.0.1@jar",
+          "name": "Tiny Skeletons",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 90644,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/TinySkeletons-v8.0.1-1.20.1-Fabric.jar",
+            "MD5": "f28a47c11003b5ff154c1241a0ee8b63"
+          }
+        },
+        {
           "id": "net.teamremastered:tlc:1.2.0@jar",
           "name": "The Lost Castle",
           "type": "FabricMod",
@@ -2114,6 +2217,26 @@
           }
         },
         {
+          "id": "fuzs.universalbonemeal:universalbonemeal:8.0.1@jar",
+          "name": "Universal Bone Meal",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 80819,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/UniversalBoneMeal-v8.0.1-1.20.1-Fabric.jar",
+            "MD5": "fc31288a24cab8842899967699365811"
+          }
+        },
+        {
+          "id": "fuzs.universalenchants:universalenchants:8.0.0@jar",
+          "name": "Universal Enchants",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 273033,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/UniversalEnchants-v8.0.0-1.20.1-Fabric.jar",
+            "MD5": "e254b8f67460af6295f3844d05bcb3ec"
+          }
+        },
+        {
           "id": "com.lion:villagertradingplus:1.1.1+mc1.20.1@jar",
           "name": "VillagersTradingPlus",
           "type": "FabricMod",
@@ -2134,6 +2257,16 @@
           },
           "required": {
             "value": false
+          }
+        },
+        {
+          "id": "fuzs.visualworkbench:visualworkbench:8.0.1@jar",
+          "name": "Visual Workbench",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 79613,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/VisualWorkbench-v8.0.1-1.20.1-Fabric.jar",
+            "MD5": "56f2ccd4463a7e4554407079733dda5e"
           }
         },
         {
