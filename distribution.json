@@ -1578,16 +1578,6 @@
           }
         },
         {
-          "id": "fabric.net.conczin:mca:7.7.3+1.20.1@jar",
-          "name": "Minecraft Comes Alive",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 13403497,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/minecraft-comes-alive-7.7.3+1.20.1-universal.jar",
-            "MD5": "e675de3fd81d6e929f9f245b3b271180"
-          }
-        },
-        {
           "id": "fr.minevegas.casino:roulettecasino:1.1.4@jar",
           "name": "MineVegas Casino",
           "type": "FabricMod",
