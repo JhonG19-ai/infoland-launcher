@@ -1674,16 +1674,6 @@
           }
         },
         {
-          "id": "net.pitan76:mcpitanlib:4.0.9-1.20.1-fabric@jar",
-          "name": "MCPitanLib",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 2887300,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/mcpitanlib-4.0.9-1.20.1-fabric.jar",
-            "MD5": "494dfddf55bafc4df6bb5a83fad7582a"
-          }
-        },
-        {
           "id": "de.keksuccino:melody:1.0.3@jar",
           "name": "Melody",
           "type": "FabricMod",
@@ -2403,6 +2393,16 @@
           }
         },
         {
+          "id": "com.tiviacz:travelersbackpack:9.1.56@jar",
+          "name": "Traveler's Backpack",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1533355,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/travelersbackpack-fabric-1.20.1-9.1.56.jar",
+            "MD5": "da3e56923668f8401993de2cc5343a0c"
+          }
+        },
+        {
           "id": "com.serilum:treeharvester:11.1@jar",
           "name": "Tree Harvester",
           "type": "FabricMod",
@@ -2443,13 +2443,13 @@
           }
         },
         {
-          "id": "net.pitan76.uncraftingtable:uncraftingtable76:1.5.6@jar",
-          "name": "Uncrafting Table",
+          "id": "com.coolerpromc:uncrafteverything:1.9.2+1.20.1-fabric@jar",
+          "name": "UncraftEverything",
           "type": "FabricMod",
           "artifact": {
-            "size": 147099,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/UncraftingTable-fabric-1.5.6.jar",
-            "MD5": "799c6e7856981588bfaf75216b3d2f03"
+            "size": 599087,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/uncrafteverything-1.9.2+1.20.1-fabric.jar",
+            "MD5": "8a6e1c2655d96337be2ebc8e9c3f6438"
           }
         },
         {
