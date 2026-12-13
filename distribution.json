@@ -322,6 +322,16 @@
           }
         },
         {
+          "id": "io.github.foundationgames:automobility:0.4.2+1.20.1-fabric@jar",
+          "name": "Automobility",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1108056,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/automobility-0.4.2+1.20.1-fabric.jar",
+            "MD5": "ae13f136fc6081cc9242fe330b9f2252"
+          }
+        },
+        {
           "id": "net.blay09.mods:balm:7.3.44@jar",
           "name": "Balm",
           "type": "FabricMod",
@@ -1143,6 +1153,16 @@
           }
         },
         {
+          "id": "generated.fabricmod:mr_fortunate_ancientdebris:3.5.2@jar",
+          "name": "Fortunate Ancient Debris",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 374640,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/fortunate-ancient-debris-3.5.2.jar",
+            "MD5": "bdda9fbbf261ba5c82d1d553e4feb256"
+          }
+        },
+        {
           "id": "com.github.teamfossilsarcheology:fossil:9.3.4.0@jar",
           "name": "Fossils and Archeology: Revival",
           "type": "FabricMod",
@@ -1356,6 +1376,16 @@
             "size": 105382,
             "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/indium-1.0.36+mc1.20.1.jar",
             "MD5": "21cefdaa742e1f31ded4f85f55a0f41c"
+          }
+        },
+        {
+          "id": "com.pockyl:inventorybackups:3.2.0@jar",
+          "name": "Inventory Backups",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 631165,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/inventorybackups-fabric-1.20.1-3.2.0.jar",
+            "MD5": "f2340980ada13b4bb353ce490344a8b5"
           }
         },
         {
