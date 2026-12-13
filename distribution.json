@@ -2224,16 +2224,6 @@
           }
         },
         {
-          "id": "com.shadowmech:santa_dweller:1.6.8@jar",
-          "name": "Santa_dweller",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 6553322,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/santa_dweller-1.20.1-1.6.8-fabric.jar",
-            "MD5": "70d9f1957627bab47b5e077bb91eded5"
-          }
-        },
-        {
           "id": "dev.tr7zw.skinlayers:skinlayers3d:1.11.4@jar",
           "name": "3d-Skin-Layers",
           "type": "FabricMod",
