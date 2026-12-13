@@ -484,6 +484,16 @@
           }
         },
         {
+          "id": "me.cg360.mod.bridging.entrypoint:bridgingmod:2.5.1+1.20.1@jar",
+          "name": "Bridging Mod",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 3577394,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/BridgingMod-2.5.1+1.20.1.fabric-release.jar",
+            "MD5": "be35439432acf2b14c580c3ab3792ee3"
+          }
+        },
+        {
           "id": "me.chrr:camerapture:1.10.12@jar",
           "name": "Camerapture",
           "type": "FabricMod",
@@ -646,6 +656,16 @@
           }
         },
         {
+          "id": "dev.kostromdan.mods:crash_assistant:1.11.12@jar",
+          "name": "Crash Assistant",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 3493041,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/CrashAssistant-fabric-1.19-1.20.1-1.11.12.jar",
+            "MD5": "d3733783d32142b1647996311c311425"
+          }
+        },
+        {
           "id": "createstructuresarise:create_structures_arise:156.29.28@jar",
           "name": "Create: Structures Arise",
           "type": "FabricMod",
@@ -713,6 +733,16 @@
             "size": 2355714,
             "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/crittersandcompanions-fabric-1.20.1-2.7.1.jar",
             "MD5": "38bd9ef42904bb32d2c1fc8c977ec758"
+          }
+        },
+        {
+          "id": "net.darkhax:darkpaintings:17.0.6@jar",
+          "name": "DarkPaintings",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 45465,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/DarkPaintings-Fabric-1.20.1-17.0.6.jar",
+            "MD5": "5cc619e42ff85ccc6abd3a70ecaf5818"
           }
         },
         {
@@ -950,11 +980,8 @@
           "type": "FabricMod",
           "artifact": {
             "size": 663136,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/entity_model_features-3.3.15-1.20.1-fabric.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/entity_model_features-3.3.15-1.20.1-fabric.jar",
             "MD5": "ffa4380e6ae29c96d5fd10dea99e74f6"
-          },
-          "required": {
-            "value": false
           }
         },
         {
@@ -963,11 +990,8 @@
           "type": "FabricMod",
           "artifact": {
             "size": 819126,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/entity_texture_features-7.2.8-1.20.1-fabric.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/entity_texture_features-7.2.8-1.20.1-fabric.jar",
             "MD5": "00cce6af9ee1143edcb199bc5936a953"
-          },
-          "required": {
-            "value": false
           }
         },
         {
@@ -1276,6 +1300,16 @@
           }
         },
         {
+          "id": "de.mschae23:grindenchantments:3.1.4+1.20.1@jar",
+          "name": "Grind Enchantments",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 150818,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/grind-enchantments-3.1.4+1.20.1.jar",
+            "MD5": "80fe8bfeb2aeb937e37e85a6e4103122"
+          }
+        },
+        {
           "id": "dev.sterner:guardvillagers:2.0.9-1.20.1@jar",
           "name": "GuardVillagers",
           "type": "FabricMod",
@@ -1449,6 +1483,16 @@
             "size": 240638,
             "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/jamlib-fabric-1.3.6+1.20.1-patch.1.jar",
             "MD5": "707165823289fdce741276c39b695931"
+          }
+        },
+        {
+          "id": "pro.mikey:justhammers:20.1.5+mc1.20.1@jar",
+          "name": "Just Hammers",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 90255,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/justhammers-fabric-20.1.5+mc1.20.1.jar",
+            "MD5": "779460918686c18e5c99cc5b7e86cb11"
           }
         },
         {
@@ -1953,6 +1997,16 @@
           }
         },
         {
+          "id": "generated.fabricmod:navidad_peruana:1.0.0@jar",
+          "name": "Navidad Peruana",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 8457135,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/navidad_peruana-1.20.1-1.0.0-fabric.jar",
+            "MD5": "0d6225a768074c600e3b0b45ceafccdd"
+          }
+        },
+        {
           "id": "elocindev.necronomicon:necronomicon:1.6.0@jar",
           "name": "Necronomicon",
           "type": "FabricMod",
@@ -2095,6 +2149,16 @@
           }
         },
         {
+          "id": "com.illusivesoulworks:polymorph:0.49.11+1.20.1@jar",
+          "name": "Polymorph",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 683213,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/polymorph-fabric-0.49.11+1.20.1.jar",
+            "MD5": "94326a451c3ef94ed3f44a119d5b866d"
+          }
+        },
+        {
           "id": "eu.ha3:presencefootsteps:1.10.1+1.20.1@jar",
           "name": "Presence Footsteps",
           "type": "FabricMod",
@@ -2224,6 +2288,16 @@
           }
         },
         {
+          "id": "com.shadowmech:santa_dweller:2.0.0@jar",
+          "name": "Santa Dweller Reworked",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 6523368,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/santa_dweller_reworked-1.20.1-2.0.0-fabric.jar",
+            "MD5": "7b4c6ec8001e44bf05691ca36ac813c1"
+          }
+        },
+        {
           "id": "dev.tr7zw.skinlayers:skinlayers3d:1.11.4@jar",
           "name": "3d-Skin-Layers",
           "type": "FabricMod",
@@ -2244,6 +2318,16 @@
             "size": 290522,
             "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/skinrestorer-2.11.1+1.20-fabric.jar",
             "MD5": "c54bbb04caa5aeba2cbe4d014f339fc5"
+          }
+        },
+        {
+          "id": "com.possible_triangle:sliceanddice:3.6.0@jar",
+          "name": "Create Slice & Dice",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 396843,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/sliceanddice-fabric-3.6.0.jar",
+            "MD5": "d80190c805764139fbd51ed1736fb6ef"
           }
         },
         {
@@ -2500,6 +2584,16 @@
             "size": 248330,
             "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/villagertradingplus-fabric-mc1.20.1-1.1.1.jar",
             "MD5": "2b363f6a6aae5b207218d89399c902b4"
+          }
+        },
+        {
+          "id": "com.faboslav:villagesandpillages:2.0.0@jar",
+          "name": "Villages&Pillages",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 155415,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/villagesandpillages-fabric-2.0.0+mc1.20.1.jar",
+            "MD5": "06f0cf8b8ed0d4784ab203b6cf2e9ca6"
           }
         },
         {
