@@ -115,7 +115,7 @@ element {
 
 element {
   interactable = false
-  source = &7Estado: {"placeholder":"serverstatus","values":{"ip":"infoland-123.play.hosting"}} &8| &f{"placeholder":"serverplayercount","values":{"ip":"infoland-123.play.hosting"}} &7conectados
+  source = &7Estado: {"placeholder":"serverstatus","values":{"ip":"147.224.231.95:25704"}} &8| &f{"placeholder":"serverplayercount","values":{"ip":"147.224.231.95:25704"}} &7conectados
   source_mode = direct
   shadow = true
   scale = 0.95
@@ -153,7 +153,7 @@ element {
 
 element {
   button_element_executable_block_identifier = infoland-join-exec-0001
-  [executable_action_instance:infoland-join-act-0001][action_type:joinserver] = infoland-123.play.hosting
+  [executable_action_instance:infoland-join-act-0001][action_type:joinserver] = 147.224.231.95:25704
   [executable_block:infoland-join-exec-0001][type:generic] = [executables:infoland-join-act-0001;]
   backgroundnormal = [source:local]/config/fancymenu/assets/btn_play_normal.png
   backgroundhovered = [source:local]/config/fancymenu/assets/btn_play_hover.png

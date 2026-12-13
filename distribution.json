@@ -8,7 +8,7 @@
       "description": "Servidor oficial de Infoland (Fabric 1.20.1)",
       "icon": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/icon.png",
       "version": "1.0.0",
-      "address": "infoland-123.play.hosting",
+      "address": "147.224.231.95:25704",
       "minecraftVersion": "1.20.1",
       "mainServer": true,
       "autoconnect": false,
@@ -2661,9 +2661,9 @@
           "name": "infoland_title_screen.txt",
           "type": "File",
           "artifact": {
-            "size": 11032,
+            "size": 11017,
             "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/files/config/fancymenu/customization/infoland_title_screen.txt",
-            "MD5": "a8e68399e3b836c187117908895c277e",
+            "MD5": "4714a5ecf4bb4ab876796c2f497fe80d",
             "path": "config/fancymenu/customization/infoland_title_screen.txt"
           }
         },

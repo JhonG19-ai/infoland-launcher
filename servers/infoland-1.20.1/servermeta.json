@@ -5,7 +5,7 @@
     "name": "Infoland",
     "description": "Servidor oficial de Infoland (Fabric 1.20.1)",
     "icon": "",
-    "address": "infoland-123.play.hosting",
+    "address": "147.224.231.95:25704",
     "mainServer": true,
     "autoconnect": false,
     "javaOptions": {
