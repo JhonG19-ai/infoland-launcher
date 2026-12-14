@@ -143,6 +143,16 @@
           }
         },
         {
+          "id": "ad_astra_giselle_addon:ad_astra_giselle_addon:6.19@jar",
+          "name": "Ad Astra: Giselle Addon",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 378892,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/Ad-Astra-Giselle-Addon-fabric-1.20.1-6.19.jar",
+            "MD5": "1765110410ecc38e1b050d692890edcc"
+          }
+        },
+        {
           "id": "de.guntram.mcmod:advancementinfo:1.20-fabric0.83.0-1.4@jar",
           "name": "AdvancementInfo",
           "type": "FabricMod",
@@ -636,6 +646,16 @@
           }
         },
         {
+          "id": "generated.fabricmod:controlling:12.0.2@jar",
+          "name": "Controlling For Fabric",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 122778,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/Controlling-fabric-1.20.1-12.0.2.jar",
+            "MD5": "87c6431504ff6a040da4533c933d6b12"
+          }
+        },
+        {
           "id": "com.github.smallinger:copperagebackport:0.1.4@jar",
           "name": "Copper-Age-Backport",
           "type": "FabricMod",
@@ -656,6 +676,16 @@
           }
         },
         {
+          "id": "net.blay09.mods:craftingtweaks:18.2.9@jar",
+          "name": "Crafting Tweaks",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 227805,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/craftingtweaks-fabric-1.20.1-18.2.9.jar",
+            "MD5": "6626b839cd4e0566e283a656021412af"
+          }
+        },
+        {
           "id": "dev.kostromdan.mods:crash_assistant:1.11.12@jar",
           "name": "Crash Assistant",
           "type": "FabricMod",
@@ -673,6 +703,26 @@
             "size": 1440122,
             "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/create_structures_arise-156.29.28-fabric-1.20.1.jar",
             "MD5": "da7432e965543b2a7f079aa14ca53d31"
+          }
+        },
+        {
+          "id": "plus.dragons.createdragonsplus:create_dragons_plus:1.11.9@jar",
+          "name": "Create: Dragons Plus",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 811569,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/create-dragons-plus-fabric-1.20.1-1.11.9.jar",
+            "MD5": "c61af9f1c3e74140f4fedf40ab1fba3c"
+          }
+        },
+        {
+          "id": "plus.dragons.createenchantmentindustry:create_enchantment_industry:2.5.4@jar",
+          "name": "Create: Enchantment Industry",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1687005,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/create-enchantment-industry-fabric-1.20.1-2.5.4.jar",
+            "MD5": "dfb6cf366c18afe98187e59ac5fbb11c"
           }
         },
         {
@@ -703,6 +753,16 @@
             "size": 484457,
             "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/create-structures-0.1.1-1.20.1-FABRIC.jar",
             "MD5": "ed0c2368482da1181e37e3e40831ba36"
+          }
+        },
+        {
+          "id": "com.tom.createores:createoreexcavation:1.6.2@jar",
+          "name": "Create Ore Excavation",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 504055,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/createoreexcavation-fabric-1.20-1.6.2.jar",
+            "MD5": "ec611f7f991683838a366cbfff5d37db"
           }
         },
         {
@@ -882,6 +942,36 @@
           }
         },
         {
+          "id": "generated.fabricmod:emi_enchanting:0.1.2+1.20.1@jar",
+          "name": "EMI Enchanting",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 15241,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/emi_enchanting-0.1.2+1.20.1.jar",
+            "MD5": "8684e1428daa0dbd3cd021d64f6dccdf"
+          }
+        },
+        {
+          "id": "fzzyhmstrs.emi_loot:emi_loot:0.7.10+1.20.1+fabric@jar",
+          "name": "EMI Loot",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 432992,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/emi_loot-0.7.10+1.20.1+fabric.jar",
+            "MD5": "bbab42e1bc87af58c41c1ad96d903e92"
+          }
+        },
+        {
+          "id": "cc.abbie:emi_ores:1.3+1.20.1+fabric@jar",
+          "name": "EMI Ores",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 115589,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/emi_ores-1.3+1.20.1+fabric.jar",
+            "MD5": "ce6aaa1017ac75415597a74aa095e103"
+          }
+        },
+        {
           "id": "dev.emi.emi.platform:emi:1.1.24+1.20.1+fabric@jar",
           "name": "EMI",
           "type": "FabricMod",
@@ -889,6 +979,26 @@
             "size": 1124008,
             "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/emi-1.1.24+1.20.1+fabric.jar",
             "MD5": "dc887c8c5b62509c7bef8010e34b4ee0"
+          }
+        },
+        {
+          "id": "moe.prwk.emiffect.loaders:emiffect:2.1.6+mc1.20.1@jar",
+          "name": "EMIffect",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 38744,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/emiffect-fabric-2.1.6+mc1.20.1.jar",
+            "MD5": "dfa5d0eecf9c89d6335ea44f189c7986"
+          }
+        },
+        {
+          "id": "generated.fabricmod:emitrades:1.2.1+mc1.20.1@jar",
+          "name": "EMI Trades",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 51479,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/emitrades-fabric-1.2.1+mc1.20.1.jar",
+            "MD5": "2ad3e27f208eb72fb9373795f1e614b6"
           }
         },
         {
@@ -1005,6 +1115,16 @@
           }
         },
         {
+          "id": "com.anthonyhilyard:equipmentcompare:1.3.8@jar",
+          "name": "Equipment Compare",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 127698,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/EquipmentCompare-1.20.1-fabric-1.3.8.jar",
+            "MD5": "46c4b54dc0fca13d454aa2cda1599b1f"
+          }
+        },
+        {
           "id": "com.ianm1647:expandeddelight:0.3.2@jar",
           "name": "Expanded Delight",
           "type": "FabricMod",
@@ -1114,6 +1234,16 @@
           },
           "required": {
             "value": false
+          }
+        },
+        {
+          "id": "me.fallenbreath:fastipping:1.0.8@jar",
+          "name": "Fast IP Ping",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 10378,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/fast-ip-ping-v1.0.8-mc1.20.4-fabric.jar",
+            "MD5": "d60358e1374736970da2d707edb73f5c"
           }
         },
         {
@@ -1340,6 +1470,16 @@
           }
         },
         {
+          "id": "com.anthonyhilyard:highlighter:1.1.9@jar",
+          "name": "Highlighter",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 30635,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/Highlighter-1.20.1-fabric-1.1.9.jar",
+            "MD5": "158dd6513d0b6fbfdcd4ba407f7d272d"
+          }
+        },
+        {
           "id": "dev.hybridlabs.aquatic:hybrid_aquatic:1.7.5@jar",
           "name": "Hybrid Aquatic",
           "type": "FabricMod",
@@ -1355,11 +1495,8 @@
           "type": "FabricMod",
           "artifact": {
             "size": 119018,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/optionalon/Iceberg-1.20.1-fabric-1.1.25.jar",
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/Iceberg-1.20.1-fabric-1.1.25.jar",
             "MD5": "063fa399d8886abc0b1b612e968b8e0b"
-          },
-          "required": {
-            "value": false
           }
         },
         {
@@ -1997,6 +2134,16 @@
           }
         },
         {
+          "id": "com.naughtyornice:naughtyornice:0.1.0@jar",
+          "name": "Naughty or Nice",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 965811,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/naughtyornice-fabric-1.20.1-0.1.0.jar",
+            "MD5": "4e7918afbc78038f230cddc98705de05"
+          }
+        },
+        {
           "id": "generated.fabricmod:navidad_peruana:1.0.0@jar",
           "name": "Navidad Peruana",
           "type": "FabricMod",
@@ -2090,6 +2237,16 @@
             "size": 905421,
             "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/owo-lib-0.11.2+1.20.jar",
             "MD5": "9150f588f732ae38c0320a17fa340626"
+          }
+        },
+        {
+          "id": "generated.fabricmod:packetfixer:3.3.2@jar",
+          "name": "Packet Fixer",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 188661,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/packetfixer-3.3.2-1.18-1.20.4-merged.jar",
+            "MD5": "494234194e4ce530719281d558510cf5"
           }
         },
         {
@@ -2298,6 +2455,16 @@
           }
         },
         {
+          "id": "generated.fabricmod:searchables:1.0.3@jar",
+          "name": "Searchables",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 80283,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/Searchables-fabric-1.20.1-1.0.3.jar",
+            "MD5": "57cbf00f9bb837538a3a694cad095a11"
+          }
+        },
+        {
           "id": "dev.tr7zw.skinlayers:skinlayers3d:1.11.4@jar",
           "name": "3d-Skin-Layers",
           "type": "FabricMod",
@@ -2434,6 +2601,16 @@
           }
         },
         {
+          "id": "com.railwayteam:railways:1.7.4+fabric-mc1.20.1@jar",
+          "name": "Create: Steam 'n' Rails",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 17105096,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/Steam_Rails-1.7.4+fabric-mc1.20.1.jar",
+            "MD5": "f69297ef7d2e6baeac2931bcb0c27ab7"
+          }
+        },
+        {
           "id": "einstein.subtle_effects:subtle_effects:1.15.3@jar",
           "name": "Subtle Effects",
           "type": "FabricMod",
@@ -2494,6 +2671,16 @@
             "size": 712243,
             "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/tlc-fabric-1.20.X-1.2.0-eyeSpy.jar",
             "MD5": "63e3777d2f01f0f2510688160f38a94f"
+          }
+        },
+        {
+          "id": "generated.fabricmod:tooltipfix:1.1.1-1.20@jar",
+          "name": "ToolTip Fix",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 12432,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/tooltipfix-1.1.1-1.20.jar",
+            "MD5": "492430f451d89f7fe2d7b8410c9748ac"
           }
         },
         {
@@ -2574,6 +2761,16 @@
             "size": 273033,
             "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/UniversalEnchants-v8.0.0-1.20.1-Fabric.jar",
             "MD5": "e254b8f67460af6295f3844d05bcb3ec"
+          }
+        },
+        {
+          "id": "com.vardeex:vardeex_christmas_bosses:1.0.0@jar",
+          "name": "Christmas Bosses",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 947913,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/vardeex_christmas_bosses-1.0.0-fabric-1.20.1.jar",
+            "MD5": "901934f6df54dfc9418c03aec475265a"
           }
         },
         {
