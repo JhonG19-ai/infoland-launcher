@@ -17,6 +17,23 @@
     -->
 
     <item>
+      <title>Novedades de Infoland Launcher v2.0.0</title>
+      <link>https://discord.gg/hqBVQ4UQe</link>
+      <pubDate>Mon, 14 Dec 2026 19:15:00 -0500</pubDate>
+      <dc:creator>Staff de Infoland</dc:creator>
+      <content:encoded><![CDATA[
+        <p>¡Ya llegó el nuevo <strong>Infoland Launcher v2.0.0</strong> completamente renovado!</p>
+        <ul>
+          <li><strong>Nuevo motor Rust + Tauri v2:</strong> 91% más ligero (8.85 MB) y mucho menor uso de RAM en PCs de bajos recursos.</li>
+          <li><strong>Escena 3D interactiva del Spawn:</strong> 4 vistas navideñas, iluminación cálida y optimización automática según perfil <strong>Patata</strong>, <strong>Medio</strong> o <strong>Alto</strong>.</li>
+          <li><strong>Calendario de Adviento:</strong> recompensas diarias entregadas automáticamente dentro del servidor.</li>
+          <li><strong>Jugadores en línea en 3D</strong> y panel en vivo.</li>
+          <li><strong>Guardarropa 3D</strong> sincronizado con <em>SkinRestorer</em> (Mojang, Ely.by y URL PNG).</li>
+        </ul>
+      ]]></content:encoded>
+    </item>
+
+    <item>
       <title>¡Infoland ahora es 24/7 en nuevo servidor + Grandes Novedades!</title>
       <link>https://discord.gg/hqBVQ4UQe</link>
       <pubDate>Sun, 13 Dec 2026 01:20:00 -0500</pubDate>
