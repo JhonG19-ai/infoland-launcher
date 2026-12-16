@@ -2744,16 +2744,6 @@
           }
         },
         {
-          "id": "com.serilum:treeharvester:11.1@jar",
-          "name": "Tree Harvester",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 115282,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/treeharvester-1.20.1-11.1.jar",
-            "MD5": "df9dc100723182686bc354983c8dada9"
-          }
-        },
-        {
           "id": "dev.emi:trinkets:3.7.2@jar",
           "name": "Trinkets",
           "type": "FabricMod",
