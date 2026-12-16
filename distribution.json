@@ -1583,6 +1583,16 @@
           }
         },
         {
+          "id": "anner.ironchest:ironchest:2.0.2@jar",
+          "name": "Iron Chests",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 583474,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/IronChests-2.0.2.jar",
+            "MD5": "390e16a36dbeaa99cf990d506a4477e5"
+          }
+        },
+        {
           "id": "elocindev.item_obliterator.fabric_quilt:item_obliterator:2.3.0@jar",
           "name": "Item Obliterator",
           "type": "FabricMod",
@@ -1882,6 +1892,26 @@
           },
           "required": {
             "value": false
+          }
+        },
+        {
+          "id": "net.kikoz:mcwholidays:1.1.2@jar",
+          "name": "Macaw's Holidays",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1006067,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/mcw-holidays-1.1.2-mc1.20.1fabric.jar",
+            "MD5": "37da51306364a3d9c6143b313b86710e"
+          }
+        },
+        {
+          "id": "net.kikoz:mcwpaintings:1.1.0@jar",
+          "name": "Macaw's Paintings",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 155072,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/mcw-paintings-1.1.0-mc1.20.1fabric.jar",
+            "MD5": "4621ced68ba7933d3a17598ca526ea52"
           }
         },
         {
@@ -2465,6 +2495,16 @@
           }
         },
         {
+          "id": "generated.fabricmod:sereneseasons:9.1.0.3@jar",
+          "name": "SereneSeasons",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 383979,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/SereneSeasons-fabric-1.20.1-9.1.0.3.jar",
+            "MD5": "274b072b1c1b83af9f55454ee1eeb65c"
+          }
+        },
+        {
           "id": "dev.tr7zw.skinlayers:skinlayers3d:1.11.4@jar",
           "name": "3d-Skin-Layers",
           "type": "FabricMod",
@@ -2691,6 +2731,16 @@
             "size": 1533355,
             "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/travelersbackpack-fabric-1.20.1-9.1.56.jar",
             "MD5": "da3e56923668f8401993de2cc5343a0c"
+          }
+        },
+        {
+          "id": "ht.treechop:treechop:0.19.0@jar",
+          "name": "HT's TreeChop",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 490611,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/TreeChop-1.20.1-fabric-0.19.0.jar",
+            "MD5": "f181028c281de7ef1fe6a4654611ccbc"
           }
         },
         {
