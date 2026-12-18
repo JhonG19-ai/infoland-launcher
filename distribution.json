@@ -2015,13 +2015,13 @@
           }
         },
         {
-          "id": "generated.fabricmod:modern_tpa_1201:1.1.0+1.20.1@jar",
-          "name": "Modern TPA (1.20.1 Client + Server)",
+          "id": "com.moderntpa:modern_tpa_1201:2.0.0+1.20.1@jar",
+          "name": "Modern TPA",
           "type": "FabricMod",
           "artifact": {
-            "size": 25835,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/modern-tpa-1.20.1.jar",
-            "MD5": "5401af862d63db2ad7f98121c6d72138"
+            "size": 29057,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/modern-tpa-1.20.1-v2.0.0.jar",
+            "MD5": "1e7eec002f66dcccb7b954bf6d550c14"
           }
         },
         {
@@ -2171,16 +2171,6 @@
             "size": 965811,
             "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/naughtyornice-fabric-1.20.1-0.1.0.jar",
             "MD5": "4e7918afbc78038f230cddc98705de05"
-          }
-        },
-        {
-          "id": "generated.fabricmod:navidad_peruana:1.0.0@jar",
-          "name": "Navidad Peruana",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 8457135,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/navidad_peruana-1.20.1-1.0.0-fabric.jar",
-            "MD5": "0d6225a768074c600e3b0b45ceafccdd"
           }
         },
         {
@@ -2475,13 +2465,13 @@
           }
         },
         {
-          "id": "com.shadowmech:santa_dweller:2.0.0@jar",
+          "id": "com.shadowmech:santa_dweller:2.1.0@jar",
           "name": "Santa Dweller Reworked",
           "type": "FabricMod",
           "artifact": {
-            "size": 6523368,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/santa_dweller_reworked-1.20.1-2.0.0-fabric.jar",
-            "MD5": "7b4c6ec8001e44bf05691ca36ac813c1"
+            "size": 6560976,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/santa_dweller_reworked-1.20.1-2.1.0-fabric.jar",
+            "MD5": "19dcd226beda4c22eff584e76be29139"
           }
         },
         {
@@ -2681,6 +2671,16 @@
             "size": 322417,
             "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/TerraBlender-fabric-1.20.1-3.0.1.11.jar",
             "MD5": "c4ab374de10e1f2a70fd44902b3d87e8"
+          }
+        },
+        {
+          "id": "generated.fabricmod:navidad_peruana:1.1.0@jar",
+          "name": "Navidad Peruana Pack",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 8655615,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/TEXTURE%20PACK%20FUSION.jar",
+            "MD5": "d452fdbb84333de9b2d1d152f6374cbb"
           }
         },
         {
