@@ -1214,13 +1214,13 @@
           }
         },
         {
-          "id": "de.keksuccino:fancymenu:3.11.1@jar",
+          "id": "de.keksuccino:fancymenu:3.8.1@jar",
           "name": "FancyMenu",
           "type": "FabricMod",
           "artifact": {
-            "size": 38496421,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/fancymenu_fabric_3.11.1_MC_1.20.1.jar",
-            "MD5": "b96b416236dfc2d3ea9a7555c49dfb85"
+            "size": 4472279,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/fancymenu_fabric_3.8.1_MC_1.20.1.jar",
+            "MD5": "352b70cfa9369147a1b0c435873bb1c0"
           }
         },
         {
