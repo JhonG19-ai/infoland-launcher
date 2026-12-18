@@ -859,6 +859,16 @@
           }
         },
         {
+          "id": "cjminecraft.doubleslabs:doubleslabs:0.2.3@jar",
+          "name": "DoubleSlabs",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 188137,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/doubleslabs-fabric-1.20.1-0.2.3.jar",
+            "MD5": "285d47124925bfe57e25dee975cfe63f"
+          }
+        },
+        {
           "id": "net.aurelj:dungeons_arise:2.1.57@jar",
           "name": "When Dungeons Arise",
           "type": "FabricMod",
@@ -2864,6 +2874,26 @@
             "size": 5279173,
             "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/voicechat-fabric-1.20.1-2.6.22.jar",
             "MD5": "326c270a4f935517ff651a2e644684df"
+          }
+        },
+        {
+          "id": "me.srrapero720:waterframes:2.1.21@jar",
+          "name": "WaterFrames",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 261824,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/waterframes-FABRIC-mc1.20.1-v2.1.21.jar",
+            "MD5": "2c114f68a8a5a1473bba1223d5bab7fa"
+          }
+        },
+        {
+          "id": "org.watermedia.loaders:watermedia:2.1.36@jar",
+          "name": "WaterMedia",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 37858040,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/watermedia-2.1.36.jar",
+            "MD5": "4b517fafc374653b97bc1a2751944b67"
           }
         },
         {
