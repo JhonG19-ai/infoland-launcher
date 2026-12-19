@@ -2485,13 +2485,13 @@
           }
         },
         {
-          "id": "com.shadowmech:santa_dweller:2.1.0@jar",
+          "id": "com.shadowmech:santa_dweller:3.0.0@jar",
           "name": "Santa Dweller Reworked",
           "type": "FabricMod",
           "artifact": {
-            "size": 6560976,
-            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/santa_dweller_reworked-1.20.1-2.1.0-fabric.jar",
-            "MD5": "19dcd226beda4c22eff584e76be29139"
+            "size": 6675432,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/santa_dweller_reworked-1.20.1-3.0.0-fabric.jar",
+            "MD5": "1a4c4d0716894050a12cfb2acc438966"
           }
         },
         {
