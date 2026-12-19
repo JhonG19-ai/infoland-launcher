@@ -2131,6 +2131,16 @@
           }
         },
         {
+          "id": "games.twinhead.moreslabsstairsandwalls:more_slabs_stairs_and_walls:4.0.0@jar",
+          "name": "More Slabs Stairs & Walls",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 4665067,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/moreslabsstairsandwalls-4.0.0.jar",
+            "MD5": "a9fa49010b71ed3830a72c59dbcc14b8"
+          }
+        },
+        {
           "id": "yalter.mousetweaks:mousetweaks:2.26@jar",
           "name": "Mouse Tweaks",
           "type": "FabricMod",
@@ -2811,6 +2821,16 @@
             "size": 273033,
             "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/UniversalEnchants-v8.0.0-1.20.1-Fabric.jar",
             "MD5": "e254b8f67460af6295f3844d05bcb3ec"
+          }
+        },
+        {
+          "id": "net.mehvahdjukaar.vsc:v_slab_compat:1.20-2.5@jar",
+          "name": "V_slab_compat",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 93215,
+            "url": "https://jhong19-ai.github.io/infoland-launcher/servers/infoland-1.20.1/fabricmods/required/v_slab_compat-1.20-2.5-fabric.jar",
+            "MD5": "9a702af310829bf566b2e05478e8b08e"
           }
         },
         {
